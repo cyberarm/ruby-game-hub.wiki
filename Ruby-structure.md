@@ -1,45 +1,45 @@
 ### Game:
-* UUID
-* mode
-* host_player
+* UUID - String
+* mode - String or Symbol
+* host_player - String
 * players - Array
-* state
+* state - String or Symbol
 
 ### Player:
-* UUID
-* account_id
-* username
-* ping
-* ip address
-* port
-* join_time
+* UUID - String
+* account_id - Integer
+* username - String
+* ping - Float
+* ip_address - String
+* port - Integer
+* join_time - Time
 
 ### GameHub:
 * games - Array
 * players - Array
-* average_wait
-* min_wait
-* max_wait
+* average_wait - Float or Integer
+* min_wait - Float or Integer
+* max_wait - Float or Integer
 
 ### Friend - DB:
-* id
-* account_id
-* friend_id
+* id - Integer
+* account_id - Integer
+* friend_id - Integer
 
 ### Account - DB:
-* id
-* username
-* email
-* encrypted_password
-* password_salt
+* id - Integer
+* username - String
+* email - String
+* encrypted_password - String
+* password_salt - String
 
 ### Leaderboard - DB:
-* id
-* name
+* id - Integer
+* name - String
 
 ### Object - DB:
-* id
-* leaderboard_id
-* account_id
-* name
-* value
+* id - Integer
+* leaderboard_id - Integer
+* account_id - Integer
+* name - String
+* value - String or number
