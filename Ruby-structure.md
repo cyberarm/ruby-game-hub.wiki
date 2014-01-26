@@ -1,4 +1,3 @@
-## Ruby structure
 ### Game:
 * UUID
 * mode
