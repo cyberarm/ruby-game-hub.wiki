@@ -1,1 +1,2 @@
-Welcome to the ruby-game-hub wiki!
+# Ruby Game Hub
+Matchmaking for Ruby.
