@@ -1,12 +1,13 @@
+Accessible instance variables.
 ### Game:
-* UUID - String
+* uuid - String
 * mode - String or Symbol
 * host_player - String
 * players - Array
 * state - String or Symbol
 
 ### Player:
-* UUID - String
+* uuid - String
 * account_id - Integer
 * username - String
 * ping - Float
