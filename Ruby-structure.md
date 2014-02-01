@@ -2,7 +2,7 @@ Accessible instance variables.
 ### Game:
 * uuid - String
 * mode - String or Symbol
-* host_player - String
+* host - String
 * players - Array
 * state - String or Symbol
 
