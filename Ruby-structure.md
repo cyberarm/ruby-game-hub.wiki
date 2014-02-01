@@ -6,6 +6,14 @@ Accessible instance variables.
 * players - Array
 * state - String or Symbol
 
+### Server:
+* uuid - String
+* ip_address - String
+* port - Integer
+* players - Integer
+* max_players - Integer
+* game_data - Array or Hash
+
 ### Player:
 * uuid - String
 * account_id - Integer
