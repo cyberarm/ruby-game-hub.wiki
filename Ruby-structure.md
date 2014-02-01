@@ -25,6 +25,7 @@ Accessible instance variables.
 
 ### GameHub:
 * games - Array
+* servers - Array
 * players - Array
 * average_wait - Float or Integer
 * min_wait - Float or Integer
