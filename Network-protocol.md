@@ -41,6 +41,9 @@ pending documentation.
 ### Friends:
 pending documentation.
 
+### Chat:
+in consideration.
+
 ### Terms explained:
 1. method - what client is requesting.
 2. time_sent - used to calculate ping.
