@@ -32,6 +32,15 @@
 * Server sends: `{method: :start_game, host: "player_username/id", ip_address: "192.167.21.123", port: 13462}`
 * Client sends: `{method: :started_game, uuid: "n21gi2…"}`
 
+### Leaderboards:
+pending documentation.
+
+### Game Invites:
+pending documentation.
+
+### Friends:
+pending documentation.
+
 ### Terms explained:
 1. method - what client is requesting.
 2. time_sent - used to calculate ping.
