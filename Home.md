@@ -1,3 +1,3 @@
 # Ruby Game Hub
-## Matchmaking for Ruby.
+### Matchmaking for Ruby.
 View [pages](_pages).
