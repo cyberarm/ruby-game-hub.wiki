@@ -7,7 +7,7 @@
 ### Heart Beat:
 * Client sends: `{method: :heart_beat, uuid: "n21gi2..."}`
 * Server sends: `{method: :heart_beat, status: "confirmed"}`
-* If client doesn't send heart beat for three minutes, they are removed from matchmaking.
+* If client doesn't send heart beat for 30 seconds, they are removed from matchmaking.
 
 ### Disconnect:
 * Client sends: `{method: :disconnect, uuid: "n21gi2…"}`
