@@ -1,7 +1,8 @@
 # Ruby Game Hub
 ## Network Protocol (TCP)
+All messages are encrypted using public/private key encryption.
 ### Connect:
-* Client sends: `{method: :connect, time_sent: Time.now, username: "string", password: "encrypted_password"}`
+* Client sends: `{method: :connect, time_sent: Time.now, username: "string", password: "password"}`
 * Server sends: `{method: :identity, uuid: "n21gi2…" your_ping: Time, time_sent: Time.now}`
 
 ### Heart Beat:
@@ -48,7 +49,7 @@ in consideration.
 1. method - what client is requesting.
 2. time_sent - used to calculate ping.
 3. username - users’ username.
-4. password - user password masked by user specified encryption key.
+4. password - user password.
 5. uuid - clients temporarily "Api key"
 6. your_ping - What the server thinks your ping is.
 7. time_sent - client compares your_ping and time_sent, client can send {method: :ping_mismatch, uuid: "n21gi2…"} if ping is incorrect (25-45 milliseconds off).
